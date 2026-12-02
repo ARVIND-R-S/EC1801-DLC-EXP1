@@ -70,7 +70,7 @@ endmodule
     
 ## Truth Table
  
-<img width="795" height="311" alt="image" src="https://github.com/user-attachments/assets/dd4ba5b9-016b-4ae5-a693-f309c60c4c0e" />
+
 
 ## Simulation Procedure
 STEP 1 – Open Terminal
@@ -120,7 +120,8 @@ was minimized to F=B'D'+BD.
 and successfully implemented using Verilog HDL.
 
 ## OUTPUT
-<img width="1920" height="1080" alt="digital exp1" src="https://github.com/user-attachments/assets/dc026479-2f69-42ca-bf83-dedaf60d97b9" />
+<img width="1365" height="768" alt="exp1shot" src="https://github.com/user-attachments/assets/c7d6a388-14a0-4244-aec2-6a62402b9b4b" />
+
 
 
 
